@@ -213,8 +213,13 @@ ORDER BY amount DESC;
 
 Result:
 
-![High Value Transactions](screenshots/high_value_transactions.png) 
-(screenshots/high_value_transactions2.png)
+### Screenshot 1: High Value Transactions
+
+![High Value Transactions](screenshots/high_value_transactions.png)
+
+### Screenshot 2: Detailed High Value Transactions Results
+
+![High Value Transactions Detail](screenshots/high_value_transactions_2.png)
 
 ---
 
