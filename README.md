@@ -122,7 +122,17 @@ WHERE is_fraud = TRUE;
 
 Result:
 
+## Fraudulent Transactions
+
+Filtered transactions flagged as fraudulent.
+
+### Screenshot 1: Fraud Transactions
+
 ![Fraud Transactions](screenshots/fraud_transactions.png)
+
+### Screenshot 2: Detailed Fraud Transactions Results
+
+![Fraud Transactions Detail](screenshots/fraud_transactions_2.png)
 
 ---
 
