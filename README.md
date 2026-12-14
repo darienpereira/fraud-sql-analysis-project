@@ -16,8 +16,6 @@ The analysis focuses on detecting potential fraud indicators including:
 - Unusual transaction times
 - Customer spending behaviour
 
-This project demonstrates how SQL can be used by a fraud data analyst to investigate transactions and support fraud prevention decisions.
-
 ---
 
 # Business Problem
@@ -42,7 +40,6 @@ The aim of this project was to answer key fraud analysis questions:
 - SQL
 - VS Code
 - GitHub
-- Power BI (dashboard planned)
 
 ---
 
